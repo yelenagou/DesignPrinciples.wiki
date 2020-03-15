@@ -1,4 +1,5 @@
-# Code Fragility - Fragility is the tendency of the software to break in many places every time it is changed. 
+# Code Fragility
+Fragility is the tendency of the software to break in many places every time it is changed. 
 - Robert C. Martin
 # Code Rigidity 
 Rigidity is the tendency for software to be difficult to change, even in simple ways. Every change causes a cascade of subsequent changes in dependent modules. 
