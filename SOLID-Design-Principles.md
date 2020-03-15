@@ -1,4 +1,4 @@
-**These design principles apply to all the Object-Oriented Programming languages such as:  C++, JAVA, Python, C# and some non OOP languages such as JavaScript.**
+**[SOLID design principles](https://en.wikipedia.org/wiki/SOLID) apply to all the Object-Oriented Programming languages such as:  C++, JAVA, Python, C# and some non OOP languages such as JavaScript.**
 <p>
 Robert C. Martin, also known as "Uncle Bob", was the founder of these principles.
 Robert Martin was also one of the contributors to Agile manifesto. </p>
