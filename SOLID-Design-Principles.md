@@ -10,8 +10,9 @@ Robert Martin was also one of the contributors to Agile manifesto. </p>
 [https://springframework.guru/gang-of-four-design-patterns/](https://springframework.guru/gang-of-four-design-patterns/)
 
 SOLID design principles are the foundation for clean maintainable software architecture.
-**S** - Single Reponsibility Princple
-**O** - Open Closed Pirnciple
-**L** - Liskov Sustitution Princple
-**I** - Interface Segregation Principle 
-**D** - Dependency Inversion Principle / Inversion of Control
+
+* **S** - Single Reponsibility Princple
+* **O** - Open Closed Pirnciple
+* **L** - Liskov Sustitution Princple
+* **I** - Interface Segregation Principle 
+* **D** - Dependency Inversion Principle / Inversion of Control
