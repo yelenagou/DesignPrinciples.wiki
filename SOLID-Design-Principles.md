@@ -5,6 +5,7 @@ Robert Martin was also one of the contributors to Agile manifesto. </p>
 
 [https://en.wikipedia.org/wiki/Robert_C._Martin](https://en.wikipedia.org/wiki/Robert_C._Martin)
 
-These principles were added to the original "Gang of Four" OOP design principles
+<p>These principles were added to the original design patterns created by the "Gang of Four" OOP design principles:<p>
+[https://springframework.guru/gang-of-four-design-patterns/](https://springframework.guru/gang-of-four-design-patterns/)
 
 SOLID design principles are the foundation for clean maintainable software architecture.
