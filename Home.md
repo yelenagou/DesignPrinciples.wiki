@@ -1,1 +1,1 @@
-Welcome to the DesignPrinciples wiki!
+Design Principles and Patterns
