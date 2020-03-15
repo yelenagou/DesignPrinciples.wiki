@@ -2,8 +2,8 @@
 
 Robert C. Martin, also known as "Uncle Bob", was the founder of these principles.
 Robert Martin was also one of the contributors to Agile manifesto. 
-[https://en.wikipedia.org/wiki/Robert_C._Martin](https://en.wikipedia.org/wiki/Robert_C._Martin)
+<p>[https://en.wikipedia.org/wiki/Robert_C._Martin](https://en.wikipedia.org/wiki/Robert_C._Martin)<p>
 
-These principles were added to the original "Gan of Four" OOP design principles
+These principles were added to the original "Gang of Four" OOP design principles
 
 SOLID design principles are the foundation for clean maintainable software architecture.
